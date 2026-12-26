@@ -1,5 +1,9 @@
 # 2. No enciende: cinco comprobaciones en orden
 
+[![Ver el vídeo en YouTube](portada.jpg)](https://www.youtube.com/watch?v=0lvp1G8qWPk)
+
+**[Ver el vídeo](https://www.youtube.com/watch?v=0lvp1G8qWPk)**
+
 Has montado tu proyecto, lo conectas y no pasa nada. Antes de cambiar piezas al azar, haz estas cinco comprobaciones. El orden importa: primero la energía, después el camino y al final la señal.
 
 > **Solo para montajes de baja tensión, de 5 V o 12 V.** No metas las puntas del multímetro en un aparato enchufado a la red eléctrica.
@@ -55,3 +59,8 @@ Para probar el pin, cambia `PIN_LED` por su número y conecta un LED con una res
 
 - El programa compila para Arduino Uno. **No se ha probado todavía en una placa real.**
 - Las lecturas que se ven en el vídeo son ejemplos, no medidas de un aparato real.
+
+## Fuentes
+
+- [Fluke: cómo probar la continuidad](https://www.fluke.com/es-es/informacion/blog/multimetros-digitales/como-probar-la-continuidad)
+- [Arduino: ejemplo Blink](https://docs.arduino.cc/built-in-examples/basics/Blink/)
