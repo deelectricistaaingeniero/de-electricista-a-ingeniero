@@ -9,6 +9,7 @@ En cada carpeta puedes encontrar esquemas de conexión, listas de materiales, c�
 | N.º | Tema | Qué hay en la carpeta | Vídeo |
 |---|---|---|---|
 | 1 | [Por qué tu tira LED se vuelve rosa al final](01-tira-led-rosa/) | Conexiones, materiales, cálculos y programa de prueba | [Ver en YouTube](https://www.youtube.com/watch?v=0PK8Ug8ji0s) |
+| 2 | [No enciende: cinco comprobaciones en orden](02-no-enciende/) | Lista de comprobaciones, uso del multímetro y programa mínimo | Próximamente |
 
 ## Cómo usar el código
 
