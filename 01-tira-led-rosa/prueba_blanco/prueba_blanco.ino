@@ -1,4 +1,4 @@
-// Voltio a Voltio - Vídeo 1: la tira LED que se vuelve rosa
+// De Electricista a Ingeniero - Vídeo 1: la tira LED que se vuelve rosa
 // Enciende toda la tira en blanco para medir el voltaje al principio,
 // en el centro y al final.
 //

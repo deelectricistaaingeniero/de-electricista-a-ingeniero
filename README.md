@@ -1,6 +1,8 @@
-# Voltio a Voltio
+# De Electricista a Ingeniero
 
-Material de apoyo de los vídeos del canal **Voltio a Voltio**, de electrónica práctica: esquemas de conexión, listas de materiales, cálculos explicados y código de Arduino.
+Material de apoyo de los vídeos del canal **De Electricista a Ingeniero**: electrónica práctica, desde lo más básico hasta lo que se estudia en ingeniería, siempre con una aplicación real.
+
+En cada carpeta puedes encontrar esquemas de conexión, listas de materiales, cálculos explicados y código de Arduino.
 
 ## Vídeos
 
