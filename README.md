@@ -1,0 +1,31 @@
+# Voltio a Voltio
+
+Material de apoyo de los vídeos del canal **Voltio a Voltio**, de electrónica práctica: esquemas de conexión, listas de materiales, cálculos explicados y código de Arduino.
+
+## Vídeos
+
+| N.º | Tema | Qué hay en la carpeta | Vídeo |
+|---|---|---|---|
+| 1 | [Por qué tu tira LED se vuelve rosa al final](01-tira-led-rosa/) | Conexiones, materiales, cálculos y programa de prueba | [Ver en YouTube](https://www.youtube.com/watch?v=0PK8Ug8ji0s) |
+
+## Cómo usar el código
+
+1. Instala el [Arduino IDE](https://www.arduino.cc/en/software).
+2. En el gestor de bibliotecas, instala las que indique la carpeta del vídeo.
+3. Abre el archivo `.ino`, elige tu placa y tu puerto, y súbelo.
+
+## Qué está comprobado y qué no
+
+Cada carpeta dice qué se ha comprobado. Los cálculos parten de valores de ejemplo, así que mide siempre en tu montaje. La voz y las imágenes de los vídeos están generadas con inteligencia artificial, y las lecturas que aparecen en pantalla son valores calculados.
+
+## Seguridad
+
+Todo lo que hay aquí es para montajes de baja tensión, de 5 V o 12 V. Desconecta la alimentación antes de cambiar cables y no abras aparatos enchufados a la red eléctrica.
+
+## ¿Algo no te funciona?
+
+Cuéntalo en [Issues](../../issues/new/choose): qué has conectado, qué esperabas y qué pasa. Si has medido voltajes, inclúyelos.
+
+## Licencia
+
+El código y los textos se pueden usar, modificar y compartir con la [licencia MIT](LICENSE).

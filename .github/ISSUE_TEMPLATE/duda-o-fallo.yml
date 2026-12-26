@@ -1,0 +1,26 @@
+name: Duda o fallo
+description: Algo no te funciona, no se entiende o está mal
+body:
+  - type: input
+    id: video
+    attributes:
+      label: ¿De qué vídeo o carpeta se trata?
+      placeholder: 01 - Tira LED rosa
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué esperabas y qué ocurre?
+    validations:
+      required: true
+  - type: textarea
+    id: montaje
+    attributes:
+      label: ¿Qué has conectado?
+      description: Placa, fuente (voltios y amperios), número de LED y longitud de los cables. Puedes añadir una foto.
+  - type: textarea
+    id: medidas
+    attributes:
+      label: Medidas o mensajes de error
+      description: Voltajes con el montaje encendido o el texto del error del Arduino IDE.

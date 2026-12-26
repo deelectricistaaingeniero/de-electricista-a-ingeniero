@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="1000" height="520" fill="#ffffff"/>
+<g fill="none" stroke-width="5" stroke-linejoin="round">
+<path stroke="#d62828" d="M440 70H50V320H110"/>
+<path stroke="#d62828" d="M560 70H950V320H890"/>
+<path stroke="#222" d="M440 120H80V300H110"/>
+<path stroke="#222" d="M560 120H920V300H890"/>
+<path stroke="#222" d="M500 145V410H360"/>
+<path stroke="#2a7f3f" d="M200 410H70V341H110"/>
+</g>
+<circle cx="500" cy="145" r="6" fill="#222"/>
+<rect x="430" y="40" width="140" height="105" rx="8" fill="#f1f3f5" stroke="#333" stroke-width="2"/>
+<text x="500" y="76" text-anchor="middle" font-weight="bold">Fuente 5 V</text>
+<text x="442" y="126" font-size="15">GND</text><text x="558" y="126" font-size="15" text-anchor="end">GND</text>
+<g fill="#fff" stroke="#d62828" stroke-width="3"><rect x="280" y="57" width="80" height="26" rx="4"/><rect x="640" y="57" width="80" height="26" rx="4"/></g>
+<text x="320" y="46" text-anchor="middle">Fusible 1</text><text x="680" y="46" text-anchor="middle">Fusible 2</text>
+<rect x="110" y="282" width="780" height="76" rx="6" fill="#f8f4e3" stroke="#333" stroke-width="2"/>
+<g font-size="15"><text x="120" y="306">GND</text><text x="120" y="326">+5 V</text><text x="120" y="346">DIN</text>
+<text x="880" y="306" text-anchor="end">GND</text><text x="880" y="326" text-anchor="end">+5 V</text></g>
+<g fill="#fff" stroke="#888" stroke-width="2"><rect x="210" y="305" width="30" height="30"/><rect x="310" y="305" width="30" height="30"/><rect x="410" y="305" width="30" height="30"/><rect x="560" y="305" width="30" height="30"/><rect x="660" y="305" width="30" height="30"/><rect x="760" y="305" width="30" height="30"/></g>
+<text x="135" y="272" font-weight="bold">Principio</text><text x="865" y="272" font-weight="bold" text-anchor="end">Final</text>
+<text x="720" y="385" text-anchor="middle">Tira WS2812B, 5 m, 300 LED</text>
+<rect x="200" y="380" width="160" height="90" rx="8" fill="#e3f0fa" stroke="#333" stroke-width="2"/>
+<text x="280" y="445" text-anchor="middle" font-weight="bold">Arduino Uno</text>
+<text x="208" y="415" font-size="15">Pin 6</text><text x="352" y="415" font-size="15" text-anchor="end">GND</text>
+<rect x="100" y="398" width="70" height="24" rx="4" fill="#fff" stroke="#2a7f3f" stroke-width="3"/><text x="135" y="446" text-anchor="middle">330 Ω</text>
+<g><path stroke="#d62828" stroke-width="5" d="M540 455h40"/><text x="590" y="461">+5 V</text><path stroke="#222" stroke-width="5" d="M660 455h40"/><text x="710" y="461">Masa (GND)</text><path stroke="#2a7f3f" stroke-width="5" d="M830 455h40"/><text x="880" y="461">Datos</text></g>
+<text x="540" y="495" font-size="15" fill="#444">La masa del Arduino pasa por detrás de la tira, sin tocarla.</text>
+</svg>
