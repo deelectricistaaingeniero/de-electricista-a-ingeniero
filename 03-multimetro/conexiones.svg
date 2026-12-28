@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="1000" height="430" fill="#ffffff"/>
+<g id="a">
+<text x="250" y="34" text-anchor="middle" font-weight="bold" font-size="19">Tensión: el multímetro toca dos puntos</text>
+<g fill="none" stroke-width="4" stroke="#222"><path d="M90 185V90H400V150M400 210V270H90V215"/><path stroke="#d62828" d="M90 120H45V370H190"/><path d="M90 250H65V340H190" stroke="#222"/></g>
+<g fill="#222"><circle cx="90" cy="120" r="6"/><circle cx="90" cy="250" r="6"/></g>
+</g>
+<g stroke="#222" stroke-width="4"><path d="M62 185H118"/><path d="M76 215H104" stroke-width="8"/></g>
+<text x="130" y="206">Pila 9 V</text><text x="112" y="176" font-weight="bold">+</text>
+<rect x="200" y="76" width="100" height="28" fill="#fff" stroke="#222" stroke-width="3"/><text x="250" y="64" text-anchor="middle">470 Ω</text>
+<path d="M380 160H420L400 194Z" fill="#f4a3a3" stroke="#222" stroke-width="3"/><path d="M380 196H420" stroke="#222" stroke-width="4"/><path d="M400 150V160M400 196V212" stroke="#222" stroke-width="4"/><text x="370" y="184" text-anchor="end">LED rojo</text>
+<rect x="190" y="320" width="190" height="75" rx="8" fill="#fff3d6" stroke="#333" stroke-width="2"/><text x="200" y="346" font-size="15">COM</text><text x="200" y="376" font-size="15">V</text><text x="300" y="366" text-anchor="middle" font-weight="bold">≈ 9 V</text>
+<path d="M500 20V410" stroke="#ccc" stroke-width="2"/>
+<text x="750" y="34" text-anchor="middle" font-weight="bold" font-size="19">Corriente: el multímetro, en medio</text>
+<g fill="none" stroke-width="4" stroke="#222"><path d="M590 185V90H900V150"/><path stroke="#222" d="M590 215V370H680"/><path stroke="#d62828" d="M900 210V340H870"/></g>
+<g stroke="#222" stroke-width="4"><path d="M562 185H618"/><path d="M576 215H604" stroke-width="8"/></g>
+<text x="630" y="206">Pila 9 V</text><text x="612" y="176" font-weight="bold">+</text>
+<rect x="700" y="76" width="100" height="28" fill="#fff" stroke="#222" stroke-width="3"/><text x="750" y="64" text-anchor="middle">470 Ω</text>
+<path d="M880 160H920L900 194Z" fill="#f4a3a3" stroke="#222" stroke-width="3"/><path d="M880 196H920" stroke="#222" stroke-width="4"/><path d="M900 150V160M900 196V212" stroke="#222" stroke-width="4"/><text x="870" y="184" text-anchor="end">LED rojo</text>
+<rect x="680" y="320" width="190" height="75" rx="8" fill="#fff3d6" stroke="#333" stroke-width="2"/><text x="860" y="346" font-size="15" text-anchor="end">mA</text><text x="690" y="376" font-size="15">COM</text><text x="775" y="354" text-anchor="middle" font-weight="bold">≈ 15 mA</text>
+</svg>
