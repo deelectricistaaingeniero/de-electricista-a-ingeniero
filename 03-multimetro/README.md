@@ -1,5 +1,9 @@
 # 3. Qué mide cada posición del multímetro
 
+[![Ver el vídeo en YouTube](portada.jpg)](https://www.youtube.com/watch?v=4jic4eXm5gQ)
+
+**[Ver el vídeo](https://www.youtube.com/watch?v=4jic4eXm5gQ)**
+
 Una rueda llena de símbolos y dos o tres agujeros para las puntas. Aquí tienes para qué sirve cada posición, con un circuito de prueba sencillo para practicar.
 
 > **Solo para baja tensión.** Practica con pilas o fuentes de 5 V, 9 V o 12 V. No aprendas midiendo en el enchufe.
