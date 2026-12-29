@@ -29,6 +29,8 @@ La punta negra va siempre en **COM**.
 
 ![Esquema: a la izquierda, el multímetro mide la tensión tocando los dos polos de la pila; a la derecha, mide la corriente intercalado entre el LED y la pila](conexiones.svg)
 
+> **Corrección al vídeo.** En la imagen de la placa de pruebas, el cable negro entra al otro lado del canal central, y así el circuito no se cierra. Ponlo en la **misma columna y en la misma mitad** que la pata corta del LED. Los cinco agujeros de cada media columna están unidos entre sí, pero el canal central separa las dos mitades.
+
 | Cantidad | Pieza | Notas |
 |---|---|---|
 | 1 | Pila de 9 V con conector | |

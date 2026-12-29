@@ -11,7 +11,7 @@ En cada carpeta puedes encontrar esquemas de conexión, listas de materiales, c�
 | 1 | [Por qué tu tira LED se vuelve rosa al final](01-tira-led-rosa/) | Conexiones, materiales, cálculos y programa de prueba | [Ver en YouTube](https://www.youtube.com/watch?v=0PK8Ug8ji0s) |
 | 2 | [No enciende: cinco comprobaciones en orden](02-no-enciende/) | Lista de comprobaciones, uso del multímetro y programa mínimo | [Ver en YouTube](https://www.youtube.com/watch?v=0lvp1G8qWPk) |
 | 3 | [Qué mide cada posición del multímetro](03-multimetro/) | Tabla para imprimir, circuito de prueba y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=4jic4eXm5gQ) |
-| 4 | [Tu primer programa en C enciende un LED](04-primer-programa/) | Conexiones, programas, reto resuelto y cálculos | Próximamente |
+| 4 | [Tu primer programa en C enciende un LED](04-primer-programa/) | Conexiones, programas, reto resuelto y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=jDsjKF17_q8) |
 
 ## Cómo usar el código
 

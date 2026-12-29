@@ -1,5 +1,9 @@
 # 4. Tu primer programa en C enciende un LED
 
+[![Ver el vídeo en YouTube](portada.jpg)](https://www.youtube.com/watch?v=jDsjKF17_q8)
+
+**[Ver el vídeo](https://www.youtube.com/watch?v=jDsjKF17_q8)**
+
 Un programa de pocas líneas que hace parpadear un LED, y un fallo muy común: el programa compila, pero el LED parece siempre encendido.
 
 ## Conexiones
