@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 340" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="950" height="340" fill="#ffffff"/>
+<g fill="none" stroke-width="5"><path stroke="#d62828" d="M270 100H700V140"/><path stroke="#222" d="M700 195V240H270"/></g>
+<rect x="70" y="60" width="200" height="220" rx="8" fill="#e3f0fa" stroke="#333" stroke-width="2"/>
+<text x="170" y="44" text-anchor="middle" font-weight="bold">Arduino Uno</text><text x="260" y="106" text-anchor="end">Pin 13</text><text x="260" y="246" text-anchor="end">GND</text>
+<rect x="400" y="84" width="120" height="32" rx="4" fill="#fff" stroke="#222" stroke-width="3"/><text x="460" y="70" text-anchor="middle">220 Ω</text>
+<path d="M676 140H724L700 180Z" fill="#f4a3a3" stroke="#222" stroke-width="3"/><path d="M676 182H724M700 182V198" stroke="#222" stroke-width="5"/>
+<text x="742" y="142">Pata larga (ánodo, +)</text><text x="742" y="167" font-weight="bold">LED rojo</text><text x="742" y="192">Pata corta (−)</text>
+<text x="460" y="310" text-anchor="middle" font-size="16" fill="#444">La corriente sale del pin 13, cruza la resistencia y el LED, y vuelve por GND.</text>
+</svg>
