@@ -1,5 +1,9 @@
 # 5. Contar en binario con ocho luces
 
+[![Ver el vídeo en YouTube](portada.jpg)](https://www.youtube.com/watch?v=zObvKfitrq0)
+
+**[Ver el vídeo](https://www.youtube.com/watch?v=zObvKfitrq0)**
+
 Con ocho luces no se cuenta hasta ocho, sino hasta **255**. Cada luz es un **bit**: apagada vale 0 y encendida vale 1. Ocho bits forman un **byte**.
 
 ## Cuánto vale cada luz
