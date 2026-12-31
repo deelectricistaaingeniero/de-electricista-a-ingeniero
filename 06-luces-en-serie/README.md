@@ -1,5 +1,9 @@
 # 6. Se funde una luz y se apagan todas
 
+[![Ver el vídeo en YouTube](portada.jpg)](https://www.youtube.com/watch?v=y02nGU_vVbU)
+
+**[Ver el vídeo](https://www.youtube.com/watch?v=y02nGU_vVbU)**
+
 En una guirnalda en serie, la corriente solo tiene un camino. Si una bombilla se funde, el camino se corta y se apagan todas, aunque las demás estén bien.
 
 > **Haz este montaje solo con 12 V.** No lo repitas con la red eléctrica ni midas en una guirnalda enchufada. En el hueco de la bombilla fundida aparecen los **230 V completos**, aunque todas las luces estén apagadas.

@@ -13,7 +13,7 @@ En cada carpeta puedes encontrar esquemas de conexión, listas de materiales, c�
 | 3 | [Qué mide cada posición del multímetro](03-multimetro/) | Tabla para imprimir, circuito de prueba y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=4jic4eXm5gQ) |
 | 4 | [Tu primer programa en C enciende un LED](04-primer-programa/) | Conexiones, programas, reto resuelto y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=jDsjKF17_q8) |
 | 5 | [Contar en binario con ocho luces](05-contar-en-binario/) | Dos montajes, programa contador, cálculos y reto resuelto | [Ver en YouTube](https://www.youtube.com/watch?v=zObvKfitrq0) |
-| 6 | [Se funde una luz y se apagan todas](06-luces-en-serie/) | Montajes en serie y en paralelo, cómo encontrar la fundida y cálculos | Próximamente |
+| 6 | [Se funde una luz y se apagan todas](06-luces-en-serie/) | Montajes en serie y en paralelo, cómo encontrar la fundida y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=y02nGU_vVbU) |
 
 ## Cómo usar el código
 
