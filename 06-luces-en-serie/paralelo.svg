@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="1000" height="330" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="19" font-weight="bold">En paralelo: cada bombilla tiene su camino</text>
+<path d="M80 176V80H800M80 204V270H800" fill="none" stroke="#222" stroke-width="4"/>
+<path d="M52 176H108" stroke="#222" stroke-width="4"/><path d="M66 204H94" stroke="#222" stroke-width="9"/><text x="116" y="180" font-weight="bold">+</text><text x="116" y="204">12 V</text>
+<rect x="188" y="68" width="64" height="24" rx="4" fill="#fff" stroke="#d62828" stroke-width="3"/><text x="220" y="60" text-anchor="middle" font-size="15">Fusible 2 A</text>
+<path d="M400 80V270" stroke="#222" stroke-width="4"/><circle cx="400" cy="175" r="27" fill="#fff"/><circle cx="400" cy="175" r="26" fill="#ffe08a" stroke="#222" stroke-width="4"/><path d="M383 158L417 192M417 158L383 192" stroke="#222" stroke-width="3"/>
+<text x="438" y="182" font-size="20" font-weight="bold">12 V</text>
+<path d="M600 80V270" stroke="#222" stroke-width="4"/><circle cx="600" cy="175" r="27" fill="#fff"/><circle cx="600" cy="175" r="26" fill="#e6e6e6" stroke="#d62828" stroke-width="4"/><path d="M600 149V166M600 184V201" stroke="#d62828" stroke-width="4"/>
+<text x="638" y="182" font-size="20" font-weight="bold">12 V</text>
+<path d="M800 80V270" stroke="#222" stroke-width="4"/><circle cx="800" cy="175" r="27" fill="#fff"/><circle cx="800" cy="175" r="26" fill="#ffe08a" stroke="#222" stroke-width="4"/><path d="M783 158L817 192M817 158L783 192" stroke="#222" stroke-width="3"/>
+<text x="838" y="182" font-size="20" font-weight="bold">12 V</text>
+<text x="600" y="308" text-anchor="middle" fill="#444">Se funde una y las otras siguen igual</text></svg>

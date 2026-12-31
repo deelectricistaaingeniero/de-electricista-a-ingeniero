@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="19" font-weight="bold">En serie: un solo camino</text>
+<path d="M80 186V120H900V260H80V214" fill="none" stroke="#222" stroke-width="4"/>
+<path d="M52 186H108" stroke="#222" stroke-width="4"/><path d="M66 214H94" stroke="#222" stroke-width="9"/><text x="116" y="190" font-weight="bold">+</text><text x="116" y="214">12 V</text>
+<rect x="158" y="108" width="64" height="24" rx="4" fill="#fff" stroke="#d62828" stroke-width="3"/><text x="190" y="100" text-anchor="middle" font-size="15">Fusible 2 A</text>
+<circle cx="360" cy="120" r="27" fill="#fff"/><circle cx="360" cy="120" r="26" fill="#fff6d8" stroke="#222" stroke-width="4"/><path d="M343 103L377 137M377 103L343 137" stroke="#222" stroke-width="3"/>
+<text x="360" y="178" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">4 V</text>
+<circle cx="560" cy="120" r="27" fill="#fff"/><circle cx="560" cy="120" r="26" fill="#fff6d8" stroke="#222" stroke-width="4"/><path d="M543 103L577 137M577 103L543 137" stroke="#222" stroke-width="3"/>
+<text x="560" y="178" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">4 V</text>
+<circle cx="760" cy="120" r="27" fill="#fff"/><circle cx="760" cy="120" r="26" fill="#fff6d8" stroke="#222" stroke-width="4"/><path d="M743 103L777 137M777 103L743 137" stroke="#222" stroke-width="3"/>
+<text x="760" y="178" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">4 V</text>
+<text x="560" y="234" text-anchor="middle" fill="#444">Las tres bien: 4 + 4 + 4 = 12 V</text>
+<path d="M80 436V370H900V510H80V464" fill="none" stroke="#222" stroke-width="4"/>
+<path d="M52 436H108" stroke="#222" stroke-width="4"/><path d="M66 464H94" stroke="#222" stroke-width="9"/><text x="116" y="440" font-weight="bold">+</text><text x="116" y="464">12 V</text>
+<rect x="158" y="358" width="64" height="24" rx="4" fill="#fff" stroke="#d62828" stroke-width="3"/><text x="190" y="350" text-anchor="middle" font-size="15">Fusible 2 A</text>
+<circle cx="360" cy="370" r="27" fill="#fff"/><circle cx="360" cy="370" r="26" fill="#e6e6e6" stroke="#222" stroke-width="4"/><path d="M343 353L377 387M377 353L343 387" stroke="#222" stroke-width="3"/>
+<text x="360" y="428" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">0 V</text>
+<circle cx="560" cy="370" r="27" fill="#fff"/><circle cx="560" cy="370" r="26" fill="#e6e6e6" stroke="#d62828" stroke-width="4"/><path d="M534 370H551M569 370H586" stroke="#d62828" stroke-width="4"/>
+<text x="560" y="428" text-anchor="middle" font-size="22" font-weight="bold" fill="#d62828">12 V</text>
+<circle cx="760" cy="370" r="27" fill="#fff"/><circle cx="760" cy="370" r="26" fill="#e6e6e6" stroke="#222" stroke-width="4"/><path d="M743 353L777 387M777 353L743 387" stroke="#222" stroke-width="3"/>
+<text x="760" y="428" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">0 V</text>
+<text x="560" y="484" text-anchor="middle" fill="#444">Fundida la del medio: no hay corriente y se apagan todas</text>
+</svg>
