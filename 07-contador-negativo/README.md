@@ -1,5 +1,9 @@
 # 7. El contador que se vuelve negativo
 
+[![Ver el vídeo en YouTube](portada.jpg)](https://www.youtube.com/watch?v=_HV0RQCkJx0)
+
+**[Ver el vídeo](https://www.youtube.com/watch?v=_HV0RQCkJx0)**
+
 Un contador llega a 32767, pasa una pieza más y marca **-32768**. El aparato no está roto: el número ya no cabe en la variable. Se llama **desbordamiento**, y la placa no avisa.
 
 ## Cuánto cabe en cada tipo

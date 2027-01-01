@@ -14,7 +14,7 @@ En cada carpeta puedes encontrar esquemas de conexión, listas de materiales, c�
 | 4 | [Tu primer programa en C enciende un LED](04-primer-programa/) | Conexiones, programas, reto resuelto y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=jDsjKF17_q8) |
 | 5 | [Contar en binario con ocho luces](05-contar-en-binario/) | Dos montajes, programa contador, cálculos y reto resuelto | [Ver en YouTube](https://www.youtube.com/watch?v=zObvKfitrq0) |
 | 6 | [Se funde una luz y se apagan todas](06-luces-en-serie/) | Montajes en serie y en paralelo, cómo encontrar la fundida y cálculos | [Ver en YouTube](https://www.youtube.com/watch?v=y02nGU_vVbU) |
-| 7 | [El contador que se vuelve negativo](07-contador-negativo/) | Programas, montaje con pantalla, límites de cada tipo y reto resuelto | Próximamente |
+| 7 | [El contador que se vuelve negativo](07-contador-negativo/) | Programas, montaje con pantalla, límites de cada tipo y reto resuelto | [Ver en YouTube](https://www.youtube.com/watch?v=_HV0RQCkJx0) |
 
 ## Cómo usar el código
 
