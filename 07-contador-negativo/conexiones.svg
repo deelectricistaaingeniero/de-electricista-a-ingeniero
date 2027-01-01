@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="900" height="330" fill="#ffffff"/>
+<g fill="none" stroke-width="5"><path stroke="#222" d="M280 100H560"/><path stroke="#d62828" d="M280 150H560"/><path stroke="#2a7f3f" d="M280 200H560"/><path stroke="#c77700" d="M280 250H560"/></g>
+<g stroke="#333" stroke-width="2"><rect x="80" y="65" width="200" height="220" rx="8" fill="#e3f0fa"/><rect x="560" y="65" width="270" height="220" rx="8" fill="#f1f3f5"/><rect x="645" y="120" width="170" height="80" rx="4" fill="#bfe3a8"/></g>
+<text x="180" y="48" text-anchor="middle" font-weight="bold">Arduino Uno R3</text><text x="695" y="48" text-anchor="middle" font-weight="bold">LCD 16x2 con módulo I2C</text>
+<g text-anchor="end"><text x="270" y="106">GND</text><text x="270" y="156">5V</text><text x="270" y="206">A4</text><text x="270" y="256">A5</text></g>
+<g><text x="570" y="106">GND</text><text x="570" y="156">VCC</text><text x="570" y="206">SDA</text><text x="570" y="256">SCL</text></g>
+<g font-family="Courier New, monospace" font-size="20"><text x="657" y="152">Piezas:</text><text x="657" y="184">-32768</text></g>
+</svg>
